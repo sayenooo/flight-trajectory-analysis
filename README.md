@@ -108,3 +108,7 @@ The metric compares horizontal point sets and ignores time ordering, altitude an
 The old ICN–FRA Excel workflow was removed from the current tree during the LHR–FRA cleanup. Its files remain in Git history. See [the cleanup record](docs/REPOSITORY_CLEANUP.md). No repository history was rewritten.
 
 Data source: OpenSky Network, supplied through the team repository. Library implementation: `sklearn.cluster.HDBSCAN`. ChatGPT/Codex assisted with code, checks, interpretation and presentation preparation. Team members must confirm their contributions before submission. This repository does not claim a from-scratch HDBSCAN implementation.
+
+## Automated verification
+
+[Geometry and provenance CI](https://github.com/sayenooo/flight-trajectory-analysis/actions/workflows/geometry.yml) runs the existing focused tests, verifies the prepared-data hash and accepted-flight ordering, and checks the retained 309×309 distance matrix for finite, nonnegative, symmetric distances and zero diagonal. It skips the raw LFS source and does not rebuild all pairwise distances or rerun the whole scientific pipeline. First execution pending.
