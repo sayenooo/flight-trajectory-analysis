@@ -4,6 +4,23 @@ Application of Aerospace Artificial Intelligence, Sejong University, Fall 2026.
 
 This project groups real London Heathrow to Frankfurt trajectories using HDBSCAN and investigates unusual horizontal route shapes. The working dataset is Lufthansa callsign **DLH5H**, aircraft type **A20N**, in **2025**.
 
+## Project at a glance
+
+| Problem | Approach | Deliverables |
+| --- | --- | --- |
+| Discover recurring route shapes and unusual trajectories | Spherical Hausdorff distance + HDBSCAN | Reproducible pipeline, cluster visualizations, parameter grid and candidate case studies |
+
+```mermaid
+flowchart LR
+    A[OpenSky observations] --> B[Cleaning and quality review]
+    B --> C[Accepted trajectories]
+    C --> D[Spherical Hausdorff matrix]
+    D --> E[HDBSCAN clustering]
+    E --> F[Visual and candidate review]
+```
+
+**Project type:** university team research. Cluster and outlier results are exploratory, not verified operational or safety findings.
+
 ## Results
 
 | Stage | Result |
