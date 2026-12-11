@@ -1,0 +1,14 @@
+{
+  "scope": "Retained prepared dataset and matrix; raw LFS source not rebuilt",
+  "flights": 309,
+  "matrix_shape": [
+    309,
+    309
+  ],
+  "symmetric": true,
+  "zero_diagonal": true,
+  "provenance": true,
+  "run_id": 48834584378,
+  "job_id": 150157757420,
+  "revision": "78887a637ad77d284cd7b6b0c6487e72b11424a3"
+}
