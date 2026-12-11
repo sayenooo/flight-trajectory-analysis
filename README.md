@@ -1,5 +1,7 @@
 # LHR to FRA flight trajectory clustering
 
+![Project overview — Flight Trajectory Analysis](docs/portfolio-cover.svg)
+
 Application of Aerospace Artificial Intelligence, Sejong University, Fall 2026.
 
 This project groups real London Heathrow to Frankfurt trajectories using HDBSCAN and investigates unusual horizontal route shapes. The working dataset is Lufthansa callsign **DLH5H**, aircraft type **A20N**, in **2025**.
